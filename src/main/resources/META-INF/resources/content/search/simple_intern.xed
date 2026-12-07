@@ -2,8 +2,8 @@
 <MyCoReWebPage>
 
   <section xml:lang="all" xmlns:xed="http://www.mycore.de/xeditor" xmlns:mir="http://www.mycore.de/mir"
-           i18n="project.simple.title">
-  <meta name='description' i18n="project.simple.description" />
+           i18n="zmo.search.simple.title">
+  <meta name='description' i18n="zmo.search.simple.description" />
     <xed:form class="form-horizontal" role="form">
       <xed:cleanup-rule xpath="//condition" relevant-if="(string-length(@value) &gt; 0) or value[string-length(text()) &gt; 0 ]" />
       <xed:cleanup-rule xpath="//boolean" relevant-if="boolean|condition" />
@@ -19,10 +19,10 @@
               <h3 class="card-title">
                 <xed:choose>
                   <xed:when test="$area = 'inventory'">
-                    <xed:output i18n="component.mods.editor.search.label.inventory" />
+                    <xed:output i18n="zmo.search.label.inventory" />
                   </xed:when>
                   <xed:when test="$area = 'publications'">
-                    <xed:output i18n="component.mods.editor.search.label.publications" />
+                    <xed:output i18n="zmo.search.label.publications" />
                   </xed:when>
                   <xed:otherwise>
                     <xed:output i18n="component.mods.editor.search.label" />
@@ -49,25 +49,25 @@
                 <xed:when test="$area = 'inventory'">
                   <!-- Sondersammlung -->
                   <xed:bind xpath="condition[@field='category.top'][@operator='like'][7]/@value" default="inventory*" />
-                  <mir:template name="selectInput" xpath="condition[@field='category.top'][2]/@value" id="inputInventory1" i18n="editor.search.mir.inventory"
-                     tooltip="editor.search.mir.inventory.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:inventory" />
+                  <mir:template name="selectInput" xpath="condition[@field='category.top'][2]/@value" id="inputInventory1" i18n="zmo.search.inventory"
+                     tooltip="zmo.search.inventory.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:inventory" />
                 </xed:when>
                 <xed:when test="$area = 'publications'">
                 <!-- Publikationsbereich -->
                   <xed:bind xpath="condition[@field='category.top'][@operator='like'][6]/@value" default="publications*" />
-                  <mir:template name="selectInput" xpath="condition[@field='category.top'][2]/@value" id="inputPublications1" i18n="editor.search.mir.publications"
-                    tooltip="editor.search.mir.publications.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:publications" />
+                  <mir:template name="selectInput" xpath="condition[@field='category.top'][2]/@value" id="inputPublications1" i18n="zmo.search.publications"
+                    tooltip="zmo.search.publications.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:publications" />
                 </xed:when>
                 <xed:otherwise>
-                  <mir:template name="selectInput" xpath="condition[@field='category.top'][3]/@value" id="inputInventory1" i18n="editor.search.mir.inventory"
-                    tooltip="editor.search.mir.inventory.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:inventory" />
-                  <mir:template name="selectInput" xpath="condition[@field='category.top'][4]/@value" id="inputPublications1" i18n="editor.search.mir.publications"
-                    tooltip="editor.search.mir.publications.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:publications" />
+                  <mir:template name="selectInput" xpath="condition[@field='category.top'][3]/@value" id="inputInventory1" i18n="zmo.search.inventory"
+                    tooltip="zmo.search.inventory.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:inventory" />
+                  <mir:template name="selectInput" xpath="condition[@field='category.top'][4]/@value" id="inputPublications1" i18n="zmo.search.publications"
+                    tooltip="zmo.search.publications.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:publications" />
               </xed:otherwise>
               </xed:choose>
            <!-- Ressource -->
-              <mir:template name="selectInput" xpath="condition[@field='category.top'][4]/@value" id="inputResources1" i18n="editor.search.mir.resources"
-                tooltip="editor.search.mir.resources.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:resources" />
+              <mir:template name="selectInput" xpath="condition[@field='category.top'][4]/@value" id="inputResources1" i18n="zmo.search.resources"
+                tooltip="zmo.search.resources.tooltip" uri="xslStyle:items2options:classification:editorComplete:-1:children:resources" />
         <!-- /xed:bind> TODO: realize search dependent on current user and state
         <xed:bind xpath="boolean[@operator='or']" default="{$CurrentUser}" -->
           <!-- xed:bind xpath="condition[@field='createdby']/@value" default="{$CurrentUser}" / -->

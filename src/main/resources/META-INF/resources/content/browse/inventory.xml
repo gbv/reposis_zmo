@@ -2,7 +2,7 @@
 <!DOCTYPE MyCoReWebPage>
 <MyCoReWebPage xmlns:i18n="http://www.mycore.org/i18n">
 
-  <section xml:lang="all" i18n="page.inventory.title">
+  <section xml:lang="all" i18n="zmo.browse.inventory.title">
     <div class="row">
         <div class="col-12">
             <h1 class="zmo-marker">

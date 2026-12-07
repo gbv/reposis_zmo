@@ -104,7 +104,7 @@
           </xed:if>
 
           <!-- Hidden parameters for MCRMailer -->
-          <input type="hidden" value="../content/below/contact.xed?XSL.Status.Style=success&amp;XSL.Status.Message=project.contact.success" name="goto" /><!-- where to go after sending mail -->
+          <input type="hidden" value="../content/below/contact.xed?XSL.Status.Style=success&amp;XSL.Status.Message=zmo.contact.success" name="goto" /><!-- where to go after sending mail -->
           <input type="hidden" value="e-mail-contact" name="xsl" /><!-- specify xsl to convert mail to for MCRMailer -->
 
           <!-- Buttons -->
@@ -221,7 +221,7 @@
           </xed:if>
 
           <!-- Hidden parameters for MCRMailer -->
-          <input type="hidden" value="../content/below/contact.xed?XSL.Status.Style=success&amp;XSL.Status.Message=project.contact.success" name="goto" /><!-- where to go after sending mail -->
+          <input type="hidden" value="../content/below/contact.xed?XSL.Status.Style=success&amp;XSL.Status.Message=zmo.contact.success" name="goto" /><!-- where to go after sending mail -->
           <input type="hidden" value="e-mail-contact" name="xsl" /><!-- specify xsl to convert mail to for MCRMailer -->
 
           <!-- Buttons -->

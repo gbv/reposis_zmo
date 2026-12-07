@@ -30,7 +30,7 @@
             href="{concat($WebApplicationBaseURL,substring($loaded_navigation_xml/@hrefStartingPage,2))}"
             class="zmo-project-slogan">
             <h1>
-              <xsl:value-of select="mcri18n:translate('project.title')" />
+              <xsl:value-of select="mcri18n:translate('zmo.title')" />
             </h1>
           </a>
         </div>
