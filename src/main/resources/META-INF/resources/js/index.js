@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
       const placeholder = await getTranslation(currentLang, 'zmo.index.search.placeholder');
       const count = await getDocumentCount();
-      input.placeholder = placeholder.replace('{0}', count.toLocaleString('de-DE'));
-    } catch {
+      input.placeholder = placeholder.replace('{0}', count.toLocaleString(currentLang));
+    } catch (err) {
       console.error('Error updating search placeholder:', err);
     }
   }
