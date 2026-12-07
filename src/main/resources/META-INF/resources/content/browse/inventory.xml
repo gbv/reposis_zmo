@@ -26,7 +26,7 @@
               <i18n:de>Information über einzelnen Bestände:</i18n:de>
               <i18n:en>Information about individual stocks:</i18n:en>
               <a href="|de:https://www.zmo.de/bibliothek/bestaende|en:https://www.zmo.de/en/library/stocks|">
-                <i class="fas fa-external-link-alt ml-3 mr-1"></i>
+                <i class="fas fa-external-link-alt ms-3 me-1"></i>
                 <i18n:de>https://www.zmo.de/bibliothek/bestaende</i18n:de>
                 <i18n:en>https://www.zmo.de/en/library/stocks</i18n:en>
               </a>
@@ -34,7 +34,7 @@
             <p class="mt-5">
               <a
                 href="../../servlets/MCRActionMappingServlet/search/inventory_simple"
-                class="btn btn-zmo mr-3">
+                class="btn btn-zmo me-3">
                 <i18n:de>Suche in Sondersammlungen</i18n:de>
                 <i18n:en>Search in special collections</i18n:en>
               </a>
@@ -70,7 +70,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/bibliothek/bestaende/nachlass-prof-dr-gerhard-hoepp|en:https://www.zmo.de/en/library/stocks/prof-dr-gerhard-hoepp-estate|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -97,7 +97,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/bibliothek/bestaende/nachlass-dr-horst-krueger|en:https://www.zmo.de/en/library/stocks/dr-horst-krueger-estate|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -123,7 +123,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/bibliothek/bestaende/forschungsmaterialien|en:https://www.zmo.de/en/library/stocks/research-documents|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -149,7 +149,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/bibliothek/bestaende/nachlass-dr-habil-peter-sebald-und-prof-trutz-von-trotha|en:https://www.zmo.de/en/library/stocks/dr-habil-peter-sebald-and-prof-trutz-von-trotha-estate|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>

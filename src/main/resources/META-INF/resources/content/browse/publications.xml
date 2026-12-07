@@ -48,7 +48,7 @@
         <p class="mt-5">
           <a
             href="../../servlets/MCRActionMappingServlet/search/publications_simple"
-            class="btn btn-zmo mr-3">
+            class="btn btn-zmo me-3">
             <i18n:de>Suche in Publikationen</i18n:de>
             <i18n:en>Search in publications</i18n:en>
           </a>
@@ -93,7 +93,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/publikationen/zmo-studien|en:https://www.zmo.de/en/publications/zmo-studies|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -115,7 +115,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/publikationen/zmo-studien/zmo-working-papers|en:https://www.zmo.de/en/publications/translate-to-english-zmo-working-papers|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -137,7 +137,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/publikationen/zmo-programmatic-texts|en:https://www.zmo.de/en/publications/translate-to-english-zmo-programmatic-texts|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -159,7 +159,7 @@
           </div>
           <div class="card-footer">
             <a href="https://www.polsoz.fu-berlin.de/ethnologie/forschung/Southern_Theory_Lecture/index.html">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Webseite</i18n:de>
               <i18n:en>To web page</i18n:en>
             </a>
@@ -198,7 +198,7 @@
           </div>
           <div class="card-footer">
             <a href="https://www.zmo.de/publikationen/texts-in-context">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>
@@ -226,7 +226,7 @@
           </div>
           <div class="card-footer">
             <a href="|de:https://www.zmo.de/bibliothek/bestaende/xxx|en:xxx|">
-              <i class="fas fa-external-link-alt mr-1"></i>
+              <i class="fas fa-external-link-alt me-1"></i>
               <i18n:de>Zur Bibliothek</i18n:de>
               <i18n:en>To the library</i18n:en>
             </a>

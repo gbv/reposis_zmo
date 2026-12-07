@@ -5,7 +5,7 @@
   exclude-result-prefixes="mcri18n">
 
   <xsl:template match="index-search-form">
-    <form action="../servlets/solr/find" id="zmo-searchMainPage" class="form-inline" role="search">
+    <form action="../servlets/solr/find" id="zmo-searchMainPage" class="d-flex" role="search">
       <div class="input-group w-100">
         <input
           name="condQuery"
@@ -15,9 +15,7 @@
           type="text"
           aria-label=""
           aria-describedby="" />
-        <div class="input-group-append">
-          <button type="submit" class="btn btn btn-primary"><i class="fas fa-search"></i></button>
-        </div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i></button>
       </div>
     </form>
   </xsl:template>

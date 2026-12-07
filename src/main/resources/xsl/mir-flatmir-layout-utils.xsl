@@ -10,9 +10,9 @@
 
   <xsl:template name="mir.navigation">
     <div id="header_box" class="clearfix container">
-      <div id="options_nav_box" class="mir-prop-nav">
+      <div id="options_nav_box" class="mir-prop-nav d-flex justify-content-end">
         <nav>
-          <ul class="navbar-nav ml-auto flex-row">
+          <ul class="navbar-nav ms-auto flex-row">
             <xsl:call-template name="mir.loginMenu" />
             <xsl:call-template name="mir.languageMenu" />
           </ul>
@@ -37,12 +37,12 @@
         <div class="zmo-search-box">
           <form
             action="{$WebApplicationBaseURL}servlets/solr/find"
-            class="searchfield_box form-inline my-2 my-lg-0"
+            class="searchfield_box d-flex my-2 my-lg-0"
             role="search">
             <input
               name="condQuery"
               placeholder="{mcri18n:translate('mir.navsearch.placeholder')}"
-              class="form-control mr-sm-2 search-query"
+              class="form-control me-sm-2 search-query"
               id="searchInput"
               type="text"
               aria-label="Search" />
@@ -68,15 +68,15 @@
           <button
             class="navbar-toggler"
             type="button"
-            data-toggle="collapse"
-            data-target="#mir-main-nav-collapse-box"
+            data-bs-toggle="collapse"
+            data-bs-target="#mir-main-nav-collapse-box"
             aria-controls="mir-main-nav-collapse-box"
             aria-expanded="false"
             aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
           <div id="mir-main-nav-collapse-box" class="collapse navbar-collapse mir-main-nav__entries">
-            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <ul class="navbar-nav me-auto mt-2 mt-lg-0">
               <xsl:call-template name="project.generate_single_menu_entry">
                 <xsl:with-param name="menuID" select="'brand'" />
               </xsl:call-template>
@@ -103,7 +103,7 @@
 
   <xsl:template name="mir.footer">
     <div class="container">
-      <div class="row no-gutters">
+      <div class="row g-0">
         <div class="col-12">
           <ul class="internal_links">
             <xsl:apply-templates select="$loaded_navigation_xml/menu[@id='below']/*" mode="footerMenu" />

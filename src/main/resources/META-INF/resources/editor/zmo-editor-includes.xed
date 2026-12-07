@@ -3,12 +3,12 @@
 
   <xed:template id="inventory">
     <xed:bind xpath="mods:classification[@authorityURI='https://repositorium.zmo.de/classifications/inventory'][@displayLabel='inventory']/@valueURIxEditor">
-      <div class="form-group row {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-right">
+      <div class="mir-form-group row {$xed-validation-marker}">
+        <label class="col-md-3 col-form-label text-end">
           <xed:output i18n="zmo.editor.inventory" />
         </label>
         <div class="col-md-6">
-          <select class="form-control form-control-inline">
+          <select class="form-control form-control-inline form-select">
             <option value="">
               <xed:output i18n="mir.select.optional" />
             </option>
@@ -22,12 +22,12 @@
 
   <xed:template id="publications">
     <xed:bind xpath="mods:classification[@authorityURI='https://repositorium.zmo.de/classifications/publications'][@displayLabel='publications']/@valueURIxEditor">
-      <div class="form-group row {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-right">
+      <div class="mir-form-group row {$xed-validation-marker}">
+        <label class="col-md-3 col-form-label text-end">
           <xed:output i18n="zmo.editor.publications" />
         </label>
         <div class="col-md-6">
-          <select class="form-control form-control-inline">
+          <select class="form-control form-control-inline form-select">
             <option value="">
               <xed:output i18n="mir.select.optional" />
             </option>
@@ -41,12 +41,12 @@
 
   <xed:template id="resources">
     <xed:bind xpath="mods:classification[@authorityURI='https://repositorium.zmo.de/classifications/resources'][@displayLabel='resources']/@valueURIxEditor">
-      <div class="form-group row {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-right">
+      <div class="mir-form-group row {$xed-validation-marker}">
+        <label class="col-md-3 col-form-label text-end">
           <xed:output i18n="zmo.editor.resources" />
         </label>
         <div class="col-md-6">
-          <select class="form-control form-control-inline">
+          <select class="form-control form-control-inline form-select">
             <option value="">
               <xed:output i18n="mir.select.optional" />
             </option>
@@ -88,12 +88,12 @@
 
   <xed:template id="typeOfHostedExemplar">
     <xed:bind xpath="mods:classification[@authorityURI='https://repositorium.zmo.de/classifications/typeOfHostedExemplar'][@displayLabel='typeOfHostedExemplar']/@valueURIxEditor">
-      <div class="form-group row {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-right">
+      <div class="mir-form-group row {$xed-validation-marker}">
+        <label class="col-md-3 col-form-label text-end">
           <xed:output i18n="zmo.editor.typeOfHostedExemplar" />
         </label>
         <div class="col-md-6">
-          <select class="form-control form-control-inline">
+          <select class="form-control form-control-inline form-select">
             <option value="">
               <xed:output i18n="mir.select.optional" />
             </option>

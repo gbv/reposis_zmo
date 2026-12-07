@@ -6,8 +6,8 @@
     <xed:form xmlns:xed="http://www.mycore.de/xeditor" method="post" role="form" class="form-horizontal">
       <xed:bind xpath="/contactMail">
         <h1>Kontakt</h1>
-        <div class="form-group row">
-          <div class="ml-3">
+        <div class="mir-form-group row">
+          <div class="ms-3">
             <p>
               Unter folgende E-Mail Adresse können Sie Kontakt zum Personal des institutionellen Repositoriums ZMO aufnehmen: <span class="madress">repositorium [at] zmo.de</span>
             </p>
@@ -21,10 +21,10 @@
 
           <!-- Subject -->
           <xed:bind xpath="subject">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label">* Anliegen:</label>
             <div class="col-md-6">
-              <select class="form-control">
+              <select class="form-control form-select">
                 <option title="Sondersammlung" value="Sondersammlung" selected="selected">Sondersammlung</option>
                 <option title="Publikationen" value="Publikationen">Publikationen</option>
                 <option title="Anderes" value="Anderes">Anderes</option>
@@ -35,7 +35,7 @@
 
           <!-- Message -->
           <xed:bind xpath="body">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label">* Nachricht:</label>
             <div class="col-md-6">
               <textarea class="form-control input-md" rows="3" required="required" type="text" />
@@ -45,7 +45,7 @@
 
           <!-- Sender Name -->
           <xed:bind xpath="to_name">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label required">
               * Name:
             </label>
@@ -57,7 +57,7 @@
 
           <!-- Sender Mail Address -->
           <xed:bind xpath="to_mail">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label required">
               * E-Mail:
             </label>
@@ -69,8 +69,8 @@
 
           <!-- Approvement 
           <xed:bind xpath="approvement">
-          <div class="form-group row ">
-            <div class="ml-3">
+          <div class="mir-form-group row ">
+            <div class="ms-3">
               *
               <input type="checkbox" value="true" required="required" />
               Ich habe die <a href="../below/rights.xml">Datenschutzerklärung</a> gelesen und erkenne sie an.
@@ -91,7 +91,7 @@
             </script>
             <script src='https://www.google.com/recaptcha/api.js?hl={$CurrentLang}'></script>
             <xed:bind xpath="attributes/attribute[@name='recaptchaParam']/@value">
-              <div class="form-group row {$xed-validation-marker} required">
+              <div class="mir-form-group row {$xed-validation-marker} required">
                 <label class="col-md-2 control-label" for="my-g-recaptcha-response">
                   <xed:output i18n="selfRegistration.captcha" />
                 </label>
@@ -108,8 +108,8 @@
           <input type="hidden" value="e-mail-contact" name="xsl" /><!-- specify xsl to convert mail to for MCRMailer -->
 
           <!-- Buttons -->
-          <div class="form-group row ">
-            <div class="ml-3">
+          <div class="mir-form-group row ">
+            <div class="ms-3">
               <button id="reset" class="btn btn-secondary" type="reset">Formular leeren</button>
               <button id="save" class="btn btn-primary" xed:target="servlet" xed:href="MCRMailer" type="submit">Nachricht senden</button>
             </div>
@@ -124,8 +124,8 @@
     <xed:form xmlns:xed="http://www.mycore.de/xeditor" method="post" role="form" class="form-horizontal">
       <xed:bind xpath="/contactMail">
         <h1>Contact</h1>
-        <div class="form-group row">
-          <div class="ml-3">
+        <div class="mir-form-group row">
+          <div class="ms-3">
             <p>
               Here you can contact the staff of the institutional repository of ZMO: <span class="madress">repositorium [at] zmo.de</span> 
             </p>
@@ -138,10 +138,10 @@
 
           <!-- Subject -->
           <xed:bind xpath="subject">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label">* Topic:</label>
             <div class="col-md-6">
-              <select class="form-control">
+              <select class="form-control form-select">
                 <option title="Sondersammlung" value="Sondersammlung" selected="selected">Collection</option>
                 <option title="Publikationen" value="Publikationen">Publications</option>
                 <option title="Anderes" value="Anderes">Other</option>
@@ -152,7 +152,7 @@
 
           <!-- Message -->
           <xed:bind xpath="body">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label">* Message:</label>
             <div class="col-md-6">
               <textarea class="form-control input-md" rows="3" required="required" type="text" />
@@ -162,7 +162,7 @@
 
           <!-- Sender Name -->
           <xed:bind xpath="to_name">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label required">
               * Name:
             </label>
@@ -174,7 +174,7 @@
 
           <!-- Sender Mail Address -->
           <xed:bind xpath="to_mail">
-          <div class="form-group row">
+          <div class="mir-form-group row">
             <label class="col-md-2 control-label required">
               * Email:
             </label>
@@ -186,8 +186,8 @@
 
           <!-- Approvement
           <xed:bind xpath="approvement">
-          <div class="form-group row ">
-            <div class="ml-3">
+          <div class="mir-form-group row ">
+            <div class="ms-3">
               *
               <input type="checkbox" value="true" required="required" />
               I have read and acknowledge the <a href="../below/rights.xml">privacy policy</a>.
@@ -208,7 +208,7 @@
             </script>
             <script src='https://www.google.com/recaptcha/api.js?hl={$CurrentLang}'></script>
             <xed:bind xpath="attributes/attribute[@name='recaptchaParam']/@value">
-              <div class="form-group row {$xed-validation-marker} required">
+              <div class="mir-form-group row {$xed-validation-marker} required">
                 <label class="col-md-2 control-label" for="my-g-recaptcha-response">
                   <xed:output i18n="selfRegistration.captcha" />
                 </label>
@@ -225,8 +225,8 @@
           <input type="hidden" value="e-mail-contact" name="xsl" /><!-- specify xsl to convert mail to for MCRMailer -->
 
           <!-- Buttons -->
-          <div class="form-group row ">
-            <div class="ml-3">
+          <div class="mir-form-group row ">
+            <div class="ms-3">
               <button id="reset" class="btn btn-secondary" type="reset">Clear Form</button>
               <button id="save" class="btn btn-primary" xed:target="servlet" xed:href="MCRMailer" type="submit">Send Message</button>
             </div>
