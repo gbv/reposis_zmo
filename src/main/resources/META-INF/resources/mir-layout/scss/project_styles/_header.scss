@@ -9,11 +9,13 @@
 // No media query since the xxl breakpoint has no upper bound on its width
 
   #header_box {
+    display: block;
     position: relative;
     margin-bottom: 0;
   }
   #project_logo_box {
     display: flex;
+    align-items: stretch;
     float: none;
   }
   .zmo-project-logo {
