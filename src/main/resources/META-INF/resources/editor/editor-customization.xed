@@ -44,29 +44,6 @@
     </xed:bind>
   </xed:template>
 
-  <!-- ========== Genre: Overrides ========== -->
-  <xed:template id="genres.issue">
-    <xed:include ref="title.original" />
-    <xed:include ref="author.repeated" />
-    <xed:include ref="editor.repeated" />
-    <xed:include ref="year.issued" />
-    <xed:include ref="place" />
-    <xed:include ref="publisher"  />
-    <xed:include ref="edition" />
-    <xed:include ref="extent" />
-    <xed:include ref="language" />
-    <xed:include ref="sdnb.repeat" />
-    <xed:include ref="identifier.managed" />
-    <xed:include ref="doi.handle.urn.repeated" />
-    <xed:include ref="subject.simple" />
-    <xed:include ref="shelfmark" />
-    <xed:include ref="abstract.simple" />
-    <xed:include ref="embargo.datetimepicker" />
-    <xed:include ref="rights" />
-    <xed:include ref="institutes" />
-    <xed:include ref="comment" />
-  </xed:template>
-
   <!-- ========== Genre: New ========== -->
   <xed:template id="genres.archivebox">
     <xed:include ref="title" />
@@ -126,6 +103,29 @@
   <xed:template id="genres.working_paper">
     <xed:include ref="genres.article" />
     <xed:include ref="inventory" />
+  </xed:template>
+
+  <!-- ========== Genre: Overrides ========== -->
+  <xed:template id="genres.issue">
+    <xed:include ref="title.original" />
+    <xed:include ref="author.repeated" />
+    <xed:include ref="editor.repeated" />
+    <xed:include ref="year.issued" />
+    <xed:include ref="place" />
+    <xed:include ref="publisher" />
+    <xed:include ref="edition" />
+    <xed:include ref="extent" />
+    <xed:include ref="language" />
+    <xed:include ref="sdnb.repeat" />
+    <xed:include ref="identifier.managed" />
+    <xed:include ref="doi.handle.urn.repeated" />
+    <xed:include ref="subject.simple" />
+    <xed:include ref="shelfmark" />
+    <xed:include ref="abstract.simple" />
+    <xed:include ref="embargo.datetimepicker" />
+    <xed:include ref="rights" />
+    <xed:include ref="institutes" />
+    <xed:include ref="comment" />
   </xed:template>
 
 </xed:template>
