@@ -10,6 +10,7 @@
     <version>2024.06-SNAPSHOT</version>
   </parent>
   <artifactId>reposis_zmo</artifactId>
+  <version>2024.06-SNAPSHOT</version>
   <properties>
     <MCR.AppName>zmo</MCR.AppName>
   </properties>
